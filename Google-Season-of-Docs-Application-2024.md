@@ -35,6 +35,19 @@ The project will involve:
 - Developing a sustainable, easy-to-navigate repository on the VirtualCoffee.io website for these resources.
 - Soliciting feedback from community members for continuous improvement of the guides.
 
+### Skills Required
+
+- Technical Writing experience, writing for a broad audience
+- Familiarity with technical concepts
+- Familiarity with GitHub workflow
+
+### Personnel
+
+- Technical Writer
+- Mentor/Project Advisor
+- Software Engineer 
+- Video Editor
+
 ### **Measuring Project Success**
 
 Success metrics will include:
