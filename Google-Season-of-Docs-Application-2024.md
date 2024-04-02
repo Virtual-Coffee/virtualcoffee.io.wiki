@@ -1,4 +1,4 @@
-## Cultivating a Comprehensive Guide Repository for Developers at VirtualCoffee.io
+## Cultivating a Comprehensive Guide Repository at VirtualCoffee.io
 
 ### **About VirtualCoffee.io**
 
